@@ -369,9 +369,18 @@
     }
 
     @media (max-width: 899px) {
-      .hero { padding-top: 56px; }
+      .hero {
+        padding-top: 36px;
+        min-height: 0;
+        padding-bottom: calc(117vw + 16px);
+        background:
+          linear-gradient(to bottom, #FFF5F6, rgba(255, 245, 246, 0)) center calc(100% - 117vw) / 100% 7vw no-repeat,
+          linear-gradient(#FFF5F6, #FFF5F6) top / 100% calc(100% - 117vw) no-repeat,
+          url('hero-bg-desktop.jpg') center bottom / 100% auto no-repeat,
+          #FFF5F6;
+      }
       .hero-rings { margin-bottom: 12px !important; }
-      .hero-rings img { width: 92px !important; }
+      .hero-rings img { width: 76px !important; }
       .hero-names { margin: 12px 0 4px; }
       .hero .scroll-cue {
         position: absolute;
