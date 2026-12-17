@@ -372,12 +372,12 @@
       .hero {
         padding-top: 36px;
         justify-content: flex-start;
-        min-height: max(100svh, 216.4vw);
+        min-height: max(100svh, 208.6vw);
         padding-bottom: 60px;
         background: #FFF5F6 url('hero-bg.jpg') center bottom / cover no-repeat;
       }
-      @media (max-width: 380px) { .hero { min-height: max(100svh, 236vw); } }
-      @media (max-width: 340px) { .hero { min-height: max(100svh, 262vw); } }
+      @media (max-width: 380px) { .hero { min-height: max(100svh, 228.2vw); } }
+      @media (max-width: 340px) { .hero { min-height: max(100svh, 254vw); } }
       .hero-rings { margin-bottom: 12px !important; }
       .hero-rings img { width: 76px !important; }
       .hero-names { margin: 12px 0 4px; }
@@ -456,6 +456,8 @@
       margin-top: 22px;
     }
 
+    .scroll-cue { cursor: pointer; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+    .hero .scroll-cue:active { transform: translateX(-50%) scale(.93); }
     .scroll-cue {
       margin-top: 46px;
       display: flex;
@@ -1068,13 +1070,13 @@
       <h1 class="hero-names">Roopak &amp; Aswathy</h1>
       <p class="hero-tag">are becoming one, and we'd love for you to witness it</p>
       <div class="hero-date">10th January 2027</div>
-      <div class="scroll-cue"><span>Scroll</span>
+      <a class="scroll-cue" href="#countdown-section" id="scrollBtn" role="button" aria-label="Scroll down"><span>Scroll</span>
         <div class="chev"></div>
-      </div>
+      </a>
     </section>
 
     <!-- COUNTDOWN -->
-    <section class="countdown">
+    <section class="countdown" id="countdown-section">
       <div class="eyebrow light">Counting Down</div>
       <h2>Until We Say &ldquo;I Do&rdquo;</h2>
       <div class="divider light"><span class="line"></span><span class="gem"></span><span class="line"></span></div>
@@ -1281,6 +1283,13 @@
     });
   </script>
 
+<script>
+document.getElementById('scrollBtn').addEventListener('click',function(e){
+  e.preventDefault();
+  var t=document.getElementById('countdown-section');
+  if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+});
+</script>
 </body>
 
 </html>
