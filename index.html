@@ -1,148 +1,1277 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Together with our families, we invite you to celebrate our wedding on 10 January 2027 at Guruvayur Sree Krishna Temple.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://roopak-aswathy.vercel.app/">
-<meta property="og:title" content="Roopak &amp; Aswathy | 10 January 2027">
-<meta property="og:description" content="Together with our families, we invite you to celebrate our wedding on 10 January 2027 at Guruvayur Sree Krishna Temple.">
-<meta property="og:image" content="https://roopak-aswathy.vercel.app/og.jpg">
-<meta property="og:image:secure_url" content="https://roopak-aswathy.vercel.app/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://roopak-aswathy.vercel.app/og.jpg">
-<title>Roopak &amp; Aswathy — Wedding Invitation</title>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
-<script src="confetti.browser.min.js"></script>
-<script>window.confetti||document.write('<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"><\/script>')</script>
-<link rel="stylesheet" href="style.css">
-</head><body class="lock">
+<html lang="en">
 
-<!-- ===== Cover / Envelope screen (shown first, unlocks on "Open Invitation") ===== -->
-<div id="cover"><div class="env">
-  <p class="eyebrow">You are invited</p>
-  <h1 class="script cover-names" style="margin:12px 0 0;color:var(--cream)">Roopak &amp; Aswathy</h1>
-  <div class="seal script">R&amp;A</div>
-  <p class="sm" style="font-style:italic">10 January 2027</p>
-  <button class="btn" style="background:var(--tan);color:var(--deep);border-color:var(--tan)" onclick="openInv()">Open Invitation</button>
-</div></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Roopak &amp; Aswathy | 10th January 2027</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="description"
+    content="Together with our families, Roopak and Aswathy invite you to celebrate their wedding on 10th January 2027.">
 
-<!-- ===== Hero / Cover section: couple monogram, names, date and venue ===== -->
-<header class="hero-sec" id="top">
-  <div class="in">
-    <p class="eyebrow">The Wedding Of</p>
-    <div class="mono script" style="margin-top:12px">R<span>&amp;</span>A</div>
-    <div class="arch" role="img" aria-label="Two engraved wedding rings reading Roopak and Aswathy, 10.01.2027, on golden sand at sunset"></div>
-    <h2 class="names script">Roopak &amp; Aswathy</h2>
-    <p class="eyebrow" style="margin-top:10px">Sunday · 10 · 01 · 2027</p>
-    <p class="sm place" style="font-style:italic;font-size:21px;margin-top:4px">Guruvayur, Thrissur</p>
-    <p class="orn">✦ ✦ ✦</p>
+  <!-- Open Graph -->
+  <meta property="og:title" content="Roopak &amp; Aswathy — Wedding Invitation">
+  <meta property="og:description"
+    content="10th January 2027 · Every love story is beautiful, but ours is our favourite">
+  <meta property="og:image" content="https://roopak-aswathy.vercel.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://roopak-aswathy.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://roopak-aswathy.vercel.app/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #FFF5F6;
+      /* white with a soft pinkish tint */
+      --cream-deep: #FFE8EB;
+      /* soft warm blush pink/white */
+      --rosewood: #A64E5E;
+      /* elegant deep rose/maroon-rose */
+      --rosewood-soft: #C27081;
+      /* softer rose */
+      --gold: #C39A3E;
+      --gold-soft: #DCC07E;
+      --ink: #3D2527;
+      /* dark cherry ink */
+      --ink-soft: #6E4E52;
+      /* medium cherry ink */
+      --maroon-1: #38151A;
+      --maroon-2: #4D1F25;
+      --maroon-3: #61272F;
+      --divider: rgba(195, 154, 62, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html.locked,
+    html.locked body {
+      overflow: hidden;
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: var(--cream);
+      color: var(--ink);
+      font-size: 19px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .eyebrow {
+      font-family: 'Jost', sans-serif;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      font-size: 12.5px;
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .eyebrow.light {
+      color: var(--gold-soft);
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--rosewood);
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 22px auto;
+      width: 220px;
+    }
+
+    .divider .line {
+      height: 1px;
+      flex: 1;
+      background: var(--divider);
+    }
+
+    .divider .gem {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    .divider.light .line {
+      background: rgba(220, 192, 126, 0.5);
+    }
+
+    .divider.light .gem {
+      background: var(--gold-soft);
+    }
+
+    /* ===================== COVER / OPENING ANIMATION ===================== */
+    #cover {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: flex;
+    }
+
+    .fold {
+      width: 50%;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.25), transparent 55%),
+        linear-gradient(160deg, #FFFDFD 0%, #FFF0F2 35%, #FFE1E5 65%, #FFCCD2 100%);
+      transition: transform 1.15s cubic-bezier(.76, 0, .18, 1), opacity 1.15s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .fold.left {
+      border-right: 1px solid rgba(255, 255, 255, 0.35);
+      align-items: flex-end;
+    }
+
+    .fold.right {
+      align-items: flex-start;
+    }
+
+    .fold-inner {
+      width: 200%;
+      height: 100%;
+      position: relative;
+    }
+
+    .fold.left .fold-inner {
+      right: 0;
+    }
+
+    #cover.open .fold.left {
+      transform: translateX(-104%);
+    }
+
+    #cover.open .fold.right {
+      transform: translateX(104%);
+    }
+
+    #cover.open {
+      pointer-events: none;
+    }
+
+    #cover.hidden {
+      display: none;
+    }
+
+    .cover-top {
+      position: absolute;
+      top: 7%;
+      left: 0;
+      right: 0;
+      text-align: center;
+      padding: 0 8%;
+    }
+
+    .cover-verse {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--ink);
+      font-size: 13.5px;
+      letter-spacing: 0.04em;
+      line-height: 1.5;
+      max-width: 260px;
+      margin: 0 auto;
+    }
+
+    .cover-verse-ref {
+      display: block;
+      margin-top: 4px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-style: normal;
+      font-size: 10.5px;
+      color: var(--gold);
+    }
+
+    .cover-center {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      z-index: 5;
+      cursor: pointer;
+    }
+
+    .seal {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, rgba(255, 255, 255, 0.55), transparent 60%), rgba(166, 78, 94, 0.06);
+      border: 1px solid rgba(166, 78, 94, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: pulseRing 2.6s ease-in-out infinite;
+    }
+
+    @keyframes pulseRing {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(166, 78, 94, 0.25);
+      }
+
+      50% {
+        box-shadow: 0 0 0 14px rgba(166, 78, 94, 0);
+      }
+    }
+
+    .tap-label {
+      margin-top: 18px;
+      color: var(--rosewood);
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      font-size: 11px;
+      font-family: 'Jost', sans-serif;
+      animation: floatY 2.4s ease-in-out infinite;
+    }
+
+    @keyframes floatY {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(6px);
+      }
+    }
+
+    .cover-bottom {
+      position: absolute;
+      bottom: 9%;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 14%;
+    }
+
+    .cover-name {
+      text-align: center;
+    }
+
+    .fold.left .cover-bottom {
+      justify-content: flex-end;
+      padding-right: 8%;
+    }
+
+    .fold.right .cover-bottom {
+      justify-content: flex-start;
+      padding-left: 8%;
+    }
+
+    .cover-name .n {
+      font-family: 'Allura', cursive;
+      font-size: clamp(46px, 10vw, 64px);
+      color: var(--rosewood);
+      line-height: 1;
+      font-weight: 400;
+    }
+
+    .cover-name .r {
+      font-family: 'Jost', sans-serif;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-size: 10px;
+      color: var(--ink-soft);
+      margin-top: 6px;
+    }
+
+    @media (max-width: 350px) {
+      .cover-name .n { font-size: 38px; }
+    }
+
+    @media (max-height: 700px) {
+      .cover-bottom { bottom: 14%; }
+    }
+
+    /* ===================== MAIN CONTENT ===================== */
+    main {
+      opacity: 0;
+      transition: opacity 1s ease 0.3s;
+    }
+
+    main.show {
+      opacity: 1;
+    }
+
+    section {
+      position: relative;
+      padding: 90px 8vw;
+      overflow: hidden;
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: max(100svh, 780px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+      padding-top: 56px;
+      padding-bottom: 60px;
+      background:
+        linear-gradient(to bottom, rgba(255, 245, 246, 0.95) 0%, rgba(255, 245, 246, 0.88) 38%, rgba(255, 245, 246, 0.35) 58%, rgba(255, 245, 246, 0) 72%),
+        url('hero-bg.jpg') center bottom/cover no-repeat;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        min-height: 100svh;
+        justify-content: center;
+        padding-right: 46%;
+        background:
+          linear-gradient(to right, #FFF5F6 0%, #FFF5F6 60%, rgba(255, 245, 246, 0) 80%),
+          url('hero-bg-desktop.jpg') right center/auto 100% no-repeat,
+          #FFF5F6;
+      }
+    }
+
+    @media (max-width: 899px) {
+      .hero { padding-top: 56px; }
+      .hero-rings { margin-bottom: 12px !important; }
+      .hero-rings img { width: 92px !important; }
+      .hero-names { margin: 12px 0 4px; }
+      .hero .scroll-cue {
+        position: absolute;
+        left: 50%;
+        bottom: 22px;
+        transform: translateX(-50%);
+        margin: 0;
+        width: 44px;
+        height: 44px;
+        justify-content: center;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 2px 10px rgba(120, 60, 70, 0.25);
+        z-index: 3;
+      }
+      .hero .scroll-cue span { display: none; }
+      .hero .scroll-cue .chev { margin-top: -5px; width: 12px; height: 12px; border-color: var(--rosewood); border-width: 2px; }
+    }
+
+    @media (min-width: 900px) {
+      .hero-names { font-size: clamp(56px, 6vw, 92px); white-space: nowrap; }
+    }
+
+    .hero-rings {
+      margin-bottom: 20px;
+    }
+
+    .hero-verse {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--ink);
+      max-width: 480px;
+      font-size: 18px;
+      line-height: 1.7;
+      margin: 6px 0 4px;
+    }
+
+    .hero-verse-ref {
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: #fdd600;
+      font-style: normal;
+    }
+
+    .hero-names {
+      font-family: 'Allura', cursive;
+      font-size: clamp(38px, 10.4vw, 108px);
+      color: var(--rosewood);
+      line-height: 1.05;
+      margin: 26px 0 10px;
+      font-weight: 400;
+    }
+
+    .hero-tag {
+      margin-top: 14px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--rosewood);
+      font-size: 17px;
+      text-wrap: balance;
+      max-width: 340px;
+    }
+
+    .hero-date {
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-size: 15px;
+      color: var(--ink);
+      margin-top: 22px;
+    }
+
+    .scroll-cue {
+      margin-top: 46px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .scroll-cue span {
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      font-size: 10.5px;
+      color: var(--ink-soft);
+    }
+
+    .chev {
+      width: 14px;
+      height: 14px;
+      border-right: 1.5px solid var(--gold);
+      border-bottom: 1.5px solid var(--gold);
+      transform: rotate(45deg);
+      animation: chevDown 1.8s ease-in-out infinite;
+    }
+
+    @keyframes chevDown {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(45deg);
+        opacity: .5;
+      }
+
+      50% {
+        transform: translateY(6px) rotate(45deg);
+        opacity: 1;
+      }
+    }
+
+    /* COUNTDOWN */
+    .countdown {
+      background: linear-gradient(160deg, var(--maroon-1), var(--maroon-3) 60%, var(--maroon-2));
+      text-align: center;
+      color: var(--cream-deep);
+    }
+
+    .countdown h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      font-size: clamp(28px, 6vw, 40px);
+      color: #F3E4C9;
+      margin: 6px 0 24px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .cbox {
+      border: 1px solid rgba(220, 192, 126, 0.4);
+      padding: 26px 8px;
+      position: relative;
+    }
+
+    .cbox::before,
+    .cbox::after {
+      content: '';
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: var(--gold-soft);
+      transform: rotate(45deg);
+      left: 50%;
+      margin-left: -4px;
+    }
+
+    .cbox::before {
+      top: -4px;
+    }
+
+    .cbox::after {
+      bottom: -4px;
+    }
+
+    .cnum {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(30px, 6vw, 44px);
+      color: #F3E4C9;
+    }
+
+    .clabel {
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-size: 10.5px;
+      color: rgba(243, 228, 201, 0.65);
+      margin-top: 6px;
+    }
+
+    /* INVITATION */
+    .invite {
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .invite-lead {
+      max-width: 560px;
+      margin: 0 auto 40px;
+      font-size: 19px;
+      color: var(--ink);
+    }
+
+    .invite-lead em {
+      color: var(--rosewood-soft);
+    }
+
+    .couple-row {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 48px;
+      max-width: 720px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .couple-col {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .couple-col .role {
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .couple-col .name {
+      font-family: 'Allura', cursive;
+      font-weight: 400;
+      font-size: 56px;
+      color: var(--rosewood);
+      line-height: 1.2;
+    }
+
+    .couple-col .parents {
+      font-style: italic;
+      color: var(--ink-soft);
+      margin-top: 8px;
+      font-size: 16.5px;
+      line-height: 1.5;
+    }
+
+    .couple-col .parents { text-wrap: balance; }
+
+    .amp {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      color: var(--gold);
+      align-self: center;
+      margin-top: 6px;
+    }
+
+    .invite-note {
+      margin-top: 42px;
+      font-style: italic;
+      color: var(--ink-soft);
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* EVENTS */
+    .events {
+      background: var(--cream-deep);
+      text-align: center;
+    }
+
+    .events h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      margin-top: 6px;
+          font-style: italic;
+      font-weight: 500;
+    }
+
+    .cards {
+      display: flex;
+      gap: 26px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 46px;
+    }
+
+    .card {
+      background: #FFFCF8;
+      border: 1px solid var(--divider);
+      padding: 38px 34px;
+      width: 320px;
+      text-align: left;
+      box-shadow: 0 18px 40px -24px rgba(74, 32, 24, 0.35);
+    }
+
+    .card .tag {
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: var(--gold);
+    }
+
+    .card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      margin: 6px 0 18px;
+          font-style: italic;
+      font-weight: 500;
+    }
+
+    .card-row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 14px;
+      align-items: flex-start;
+    }
+
+    .card-row .ic {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--rosewood-soft);
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .card-row .t1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .card-row .t2 {
+      font-style: italic;
+      color: var(--ink-soft);
+      font-size: 15.5px;
+    }
+
+    .card-desc {
+      font-style: italic;
+      color: var(--rosewood);
+      font-size: 17px;
+      line-height: 1.5;
+      margin: 16px 0 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .card-attire {
+      font-size: 15.5px;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      margin: 0 0 14px;
+    }
+
+    .card-attire span {
+      display: block;
+      font-family: 'Jost', sans-serif;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      font-size: 10.5px;
+      color: var(--gold);
+      margin-bottom: 3px;
+    }
+
+    .card-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 11px 24px;
+      border: 1px solid var(--gold);
+      color: var(--rosewood);
+      text-decoration: none;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 11.5px;
+      font-family: 'Jost', sans-serif;
+      transition: all .25s ease;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .card-actions .card-btn {
+      margin-top: 0;
+    }
+
+    .card-btn:hover {
+      background: var(--rosewood);
+      color: #fff;
+      border-color: var(--rosewood);
+    }
+
+    /* VENUE */
+    /* VENUE */
+    .venue {
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .venue h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      margin-top: 6px;
+          font-style: italic;
+      font-weight: 500;
+    }
+
+    .venue-card {
+      max-width: 620px;
+      margin: 44px auto 0;
+      border: 1px solid var(--divider);
+      padding: 54px 34px;
+      background: #FFFCF8;
+      text-align: center;
+      box-shadow: 0 18px 40px -24px rgba(74, 32, 24, 0.35);
+    }
+
+    .venue-tag {
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-size: 11px;
+      color: var(--gold);
+    }
+
+    .venue-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--rosewood-soft);
+      font-size: clamp(30px, 5vw, 44px);
+      margin: 12px 0 6px;
+    }
+
+    .venue-addr {
+      font-style: italic;
+      color: var(--ink-soft);
+      font-size: 17px;
+    }
+
+    .venue-map {
+      display: block;
+      width: 100%;
+      margin-top: 28px;
+      border: 1px solid var(--divider);
+      border-radius: 2px;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .venue-map img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .venue-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 18px;
+      padding: 14px 30px;
+      border: 1px solid var(--gold);
+      color: var(--rosewood);
+      text-decoration: none;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      font-size: 12px;
+      font-family: 'Jost', sans-serif;
+      transition: all .25s ease;
+    }
+
+    .venue-btn:hover {
+      background: var(--rosewood);
+      color: #fff;
+      border-color: var(--rosewood);
+    }
+
+    /* PHOTO */
+    .photo-section {
+      padding: 0;
+      position: relative;
+    }
+
+    .photo-wrap {
+      position: relative;
+      width: 100%;
+      height: 70vh;
+      min-height: 420px;
+      overflow: hidden;
+    }
+
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.92) contrast(1.02);
+    }
+
+    .photo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(43, 19, 16, 0.05) 0%, rgba(43, 19, 16, 0.55) 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      text-align: center;
+      padding-bottom: 44px;
+    }
+
+    .photo-caption {
+      color: #F8ECE0;
+      font-style: italic;
+      font-size: 19px;
+      letter-spacing: 0.03em;
+    }
+
+    .photo-caption .amp2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      display: block;
+      margin-top: 6px;
+      color: #F3E4C9;
+          font-style: italic;
+      font-weight: 500;
+    }
+
+    /* CLOSING */
+    .closing {
+      background: linear-gradient(170deg, var(--maroon-1), var(--maroon-2) 55%, var(--maroon-3));
+      text-align: center;
+      color: var(--cream-deep);
+      padding-bottom: 120px;
+    }
+
+    .closing .names {
+      font-family: 'Allura', cursive;
+      font-size: clamp(38px, 10.4vw, 92px);
+      color: #F3E4C9;
+      margin: 16px 0 10px;
+      font-weight: 400;
+    }
+
+    .closing .date {
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      font-size: 13px;
+      color: rgba(243, 228, 201, 0.7);
+    }
+
+    .closing .msg {
+      font-style: italic;
+      color: #F3E4C9;
+      margin: 34px 0 6px;
+      font-size: 19px;
+    }
+
+    .closing .tag {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--gold-soft);
+      font-size: 20px;
+      margin-top: 22px;
+    }
+
+    .closing .foot {
+      margin-top: 42px;
+      letter-spacing: 0.2em;
+      font-size: 11px;
+      color: rgba(243, 228, 201, 0.55);
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 70px 7vw;
+      }
+
+      .cards {
+        gap: 20px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 340px;
+      }
+
+      .couple-row {
+        gap: 20px;
+      }
+
+      .amp {
+        display: none;
+      }
+    }
+
+    /* ---- Mute / Unmute button ---- */
+    #mute-btn {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      z-index: 1000;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(195, 154, 62, 0.55);
+      color: var(--rosewood);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 18px -6px rgba(74, 32, 24, 0.35);
+      transition: background .2s ease, transform .15s ease;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    #mute-btn:hover {
+      background: rgba(255, 255, 255, 1);
+      transform: scale(1.08);
+    }
+
+    #mute-btn:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background music (autoplay, loop) -->
+  <audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Mute / Unmute button — fixed bottom-left, always visible -->
+  <button id="mute-btn" aria-label="Toggle music" title="Toggle music">
+    <svg id="icon-sound" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+    </svg>
+    <svg id="icon-muted" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <!-- ============ COVER / OPENING ANIMATION ============ -->
+  <div id="cover">
+    <div class="fold left">
+      <div class="cover-top">
+        <p class="cover-verse">“Every love story is beautiful, but ours is our favourite”</p>
+      </div>
+      <div class="cover-bottom">
+        <div class="cover-name">
+          <div class="n">Roopak</div>
+          <div class="r">The Groom</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cover-center" id="tapToOpen">
+      <div class="seal">
+        <img src="ra.png" alt="RA Monogram" style="width:84px; height:84px; object-fit:contain;">
+      </div>
+      <div class="tap-label">Tap to open</div>
+    </div>
+
+    <div class="fold right">
+      <div class="cover-bottom">
+        <div class="cover-name">
+          <div class="n">Aswathy</div>
+          <div class="r">The Bride</div>
+        </div>
+      </div>
+    </div>
   </div>
-</header>
 
-<!-- ===== Invocation & verse section ===== -->
-<section class="cr fade"><div class="in">
-  <p class="eyebrow" style="margin-top:0;letter-spacing:.3em">Om Shree Ganeshaya Namah</p>
-  <p class="orn" style="margin:14px 0 18px">✦</p>
-  <p style="font-size:26px;font-style:italic;line-height:1.4">“Two hearts, one beautiful journey, a lifetime of togetherness.”</p>
-</div></section>
+  <!-- ============ MAIN CONTENT ============ -->
+  <main id="main">
 
-<!-- ===== Invitation section: groom's family, then bride's family ===== -->
-<section class="fade"><div class="in">
-  <p class="eyebrow">With the divine blessings of Sree Guruvayurappan and our elders</p>
-  <h2 style="margin:8px 0 4px">Two families, one joy</h2>
-  <p class="sm">Together with our beloved families, we cordially invite you to grace the auspicious occasion of our wedding with your esteemed presence and blessings.</p>
-  <div class="card"><p class="lbl">The Groom</p>
-    <h2 class="script">Roopak Dev</h2>
-    <p style="font-style:italic">Son of</p>
-    <p class="big">Radhakrishnan T.V &amp; Rekha Radhakrishnan</p></div>
-  <p class="script" style="font-size:38px;color:var(--sage)">with</p>
-  <div class="card"><p class="lbl">The Bride</p>
-    <h2 class="script">Aswathy</h2>
-    <p style="font-style:italic">Daughter of</p>
-    <p class="big">Late Radhakrishnan A.B &amp; Biji Radhakrishnan</p></div>
-</div></section>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-rings">
+        <img src="rings.png" alt="Wedding rings" style="width:130px; height:auto; display:block; margin:0 auto;">
+      </div>
+      <p class="hero-verse">“A love that grew with time, a bond that chose forever”
+      </p>
+      <h1 class="hero-names">Roopak &amp; Aswathy</h1>
+      <p class="hero-tag">are becoming one, and we'd love for you to witness it</p>
+      <div class="hero-date">10th January 2027</div>
+      <div class="scroll-cue"><span>Scroll</span>
+        <div class="chev"></div>
+      </div>
+    </section>
 
-<!-- ===== Quote band: "Two hearts, one journey" ===== -->
-<div class="band"><p class="script fade">Two hearts, one journey</p></div>
+    <!-- COUNTDOWN -->
+    <section class="countdown">
+      <div class="eyebrow light">Counting Down</div>
+      <h2>Until We Say &ldquo;I Do&rdquo;</h2>
+      <div class="divider light"><span class="line"></span><span class="gem"></span><span class="line"></span></div>
+      <div class="countdown-grid" id="countdown">
+        <div class="cbox">
+          <div class="cnum" id="cd-days">00</div>
+          <div class="clabel">Days</div>
+        </div>
+        <div class="cbox">
+          <div class="cnum" id="cd-hours">00</div>
+          <div class="clabel">Hours</div>
+        </div>
+        <div class="cbox">
+          <div class="cnum" id="cd-mins">00</div>
+          <div class="clabel">Minutes</div>
+        </div>
+        <div class="cbox">
+          <div class="cnum" id="cd-secs">00</div>
+          <div class="clabel">Seconds</div>
+        </div>
+      </div>
+    </section>
 
-<!-- ===== Our Beautiful Journey ===== -->
-<section class="fade"><div class="in">
-  <p class="eyebrow">Together</p>
-  <h2 class="script j-title" style="margin:6px 0 22px;color:var(--wine)">Our Beautiful Journey</h2>
-  <img class="photo" src="assets/journey.jpg" width="1086" height="1448" loading="lazy" decoding="async" alt="Roopak and Aswathy standing together and smiling, Roopak in a maroon striped shirt and Aswathy in a lavender saree">
-  <p style="font-size:24px;font-style:italic;line-height:1.4;margin-top:28px">“From little moments to a lifetime of memories.”</p>
-</div></section>
+    <!-- INVITATION -->
+    <section class="invite">
+      <div class="eyebrow">Om Shree Ganeshaya Namah</div>
+      <div class="divider"><span class="line"></span><span class="gem"></span><span class="line"></span></div>
+      <p class="invite-lead">With the divine blessings of Sree Guruvayurappan and our elders, together with our beloved
+        families, we joyfully invite you to witness and celebrate the beginning of our <em>beautiful journey
+        together</em>.</p>
 
-<!-- ===== Save the Date Intro section ===== -->
-<section class="pre-scratch fade"><div class="in">
-  <p class="eyebrow">The Countdown Begins</p>
-  <h2 class="script j-title">A Beautiful Beginning</h2>
-  <p class="orn" style="margin:8px 0 12px">✦ ✦ ✦</p>
-</div></section>
+      <div class="couple-row">
+        <div class="couple-col">
+          <div class="role">The Groom</div>
+          <div class="name">Roopak Dev</div>
+          <div class="parents">Son of Radhakrishnan T.V &amp; Rekha Radhakrishnan</div>
+        </div>
+        <div class="amp">&amp;</div>
+        <div class="couple-col">
+          <div class="role">The Bride</div>
+          <div class="name">Aswathy</div>
+          <div class="parents">Daughter of Late Radhakrishnan A.B &amp; Biji Radhakrishnan</div>
+        </div>
+      </div>
 
-<!-- ===== Save the Date: scratch card reveal + countdown timer ===== -->
-<section class="scratch-section fade"><div class="in">
-  <p class="eyebrow">Save the Date</p>
-  <h2 style="margin:6px 0">Scratch to Reveal</h2>
-  <p class="sm">Scratch the card to unveil our special day.</p>
-  <div class="sc" id="sc">
-    <p class="eyebrow" style="color:var(--cream)">We are getting married on</p>
-    <p class="script" style="font-size:42px;color:var(--tan);line-height:1.3;white-space:nowrap">10 January 2027</p>
-    <div id="cd"></div>
-    <canvas id="cv"></canvas>
-  </div>
-</div></section>
+      <p class="invite-note">Your gracious presence, love and blessings will make our celebration complete as we begin
+        this beautiful new chapter, hand in hand.</p>
 
-<!-- ===== Programme & Location section: ceremony and reception venues with map links ===== -->
-<section id="location" class="fade"><div class="in">
-  <p class="eyebrow" style="color:var(--sage)">Wedding Programme &amp; Venue</p>
-  <h2>When &amp; Where</h2>
-  <div class="card"><p class="lbl">Wedding Ceremony</p>
-    <p class="big ev-d">Sunday, 10 January 2027</p>
-    <p class="sm" style="font-style:italic">7:30 AM – 8:30 AM</p>
-    <p class="big" style="margin-top:14px">Guruvayur Sree Krishna Temple</p>
-    <p class="sm">Guruvayur, Thrissur, Kerala</p>
-    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Guruvayur+Sree+Krishna+Temple+Guruvayur+Thrissur+Kerala">Get Directions</a>
-    <a class="btn alt" href="wedding-ceremony.ics" download="Roopak-Aswathy-Wedding-Ceremony.ics">Add to Calendar</a></div>
-  <div class="card"><p class="lbl">Wedding Reception</p>
-    <p class="big ev-d">Sunday, 10 January 2027</p>
-    <p class="sm" style="font-style:italic">6:00 PM – 10:00 PM</p>
-    <p class="big" style="margin-top:14px">Kastel Garden</p>
-    <p class="sm">Poonkunnam, Thrissur, Kerala</p>
-    <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/SSDYhmX2ZkAbyuFw7?g_st=ac">Get Directions</a>
-    <a class="btn alt" href="wedding-reception.ics" download="Roopak-Aswathy-Wedding-Reception.ics">Add to Calendar</a></div>
-</div></section>
+    </section>
 
-<!-- ===== Thank You section: closing note and best wishes ===== -->
-<section class="dk fade" id="closing" style="padding:84px 20px"><div class="in">
-  <p class="orn" style="margin-top:0">✦ ✦ ✦</p>
-  <h2 style="font-size:48px">Thank You</h2>
-  <p style="font-style:italic;margin:10px 0">Your presence is the greatest gift we would ask for.</p>
-  <!-- OPTIONAL CONTACT BLOCK (remove this comment wrapper to show it; add the family contact name and number)
-  <p class="eyebrow" style="margin-top:34px">Sharing the Happiness</p>
-  <p class="big" style="color:var(--cream)">Contact Name</p>
-  <p class="sm" style="margin-top:4px"><a href="tel:+91XXXXXXXXXX" style="color:var(--cream);text-decoration:none">Mob: XXXXXXXXXX</a></p>
-  -->
-  <p class="script" style="font-size:34px;color:var(--tan);margin-top:34px">Roopak &amp; Aswathy</p>
-  <p class="eyebrow" style="margin-top:6px;color:var(--cream)">10.01.2027</p>
-</div></section>
+    <!-- EVENTS -->
+    <section class="events">
+      <div class="eyebrow">Celebrations</div>
+      <h2>Events</h2>
+      <div class="divider"><span class="line"></span><span class="gem"></span><span class="line"></span></div>
 
-<!-- Floating music toggle button -->
-<button id="music-toggle" class="music-btn" aria-label="Toggle background music" style="display:none">
-  <svg class="music-icon-play" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
-    <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
-  </svg>
-  <svg class="music-icon-pause" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="display:none">
-    <path d="M4.27 3L3 4.27l9 9v.28c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4v-1.73l4.73 4.73c-.24.08-.48.15-.73.2v2.04c.82-.16 1.58-.49 2.24-.96l2.46 2.46L21 20.73 4.27 3zM14 7h4V3h-6v5.18l2 2V7z"/>
-  </svg>
-</button>
+      <div class="cards">
+        <div class="card">
+          <div class="tag">With Divine Blessings</div>
+          <h3>Wedding Ceremony</h3>
+          <div class="card-row"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg></span>
+            <div>
+              <div class="t1">10th January 2027 — Sunday</div>
+              <div class="t2">7:30 AM – 8:30 AM</div>
+            </div>
+          </div>
+          <div class="card-row"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg></span>
+            <div>
+              <div class="t1">Guruvayur Sree Krishna Temple</div>
+              <div class="t2">Guruvayur, Thrissur, Kerala</div>
+            </div>
+          </div>
+          <p class="card-desc">With the blessings of Sree Guruvayurappan, we begin our journey together.</p>
+          <div class="card-actions">
+            <a class="card-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Guruvayur+Sree+Krishna+Temple+Guruvayur+Thrissur+Kerala" target="_blank" rel="noopener">Open Location</a>
+            <a class="card-btn" href="wedding-ceremony.ics" download="Roopak-Aswathy-Wedding-Ceremony.ics">Add to Calendar</a>
+          </div>
+        </div>
 
-<audio id="bg-music" src="music.mp3" preload="auto" loop playsinline></audio>
+        <div class="card">
+          <div class="tag">Celebrate With Us</div>
+          <h3>Wedding Reception</h3>
+          <div class="card-row"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg></span>
+            <div>
+              <div class="t1">10th January 2027 — Sunday</div>
+              <div class="t2">6:00 PM – 10:00 PM</div>
+            </div>
+          </div>
+          <div class="card-row"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg></span>
+            <div>
+              <div class="t1">Kastel Garden</div>
+              <div class="t2">Poonkunnam, Thrissur, Kerala</div>
+            </div>
+          </div>
+          <p class="card-desc">An evening of joy, blessings and togetherness with family and friends.</p>
+          <div class="card-actions">
+            <a class="card-btn" href="https://maps.app.goo.gl/SSDYhmX2ZkAbyuFw7?g_st=ac" target="_blank" rel="noopener">Open Location</a>
+            <a class="card-btn" href="wedding-reception.ics" download="Roopak-Aswathy-Wedding-Reception.ics">Add to Calendar</a>
+          </div>
+        </div>
 
-<script src="script.js"></script>
-</body></html>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <div class="names">Roopak &amp; Aswathy</div>
+      <p class="msg">With Love &amp; Blessings,<br>we look forward to celebrating with you.</p>
+    </section>
+
+  </main>
+
+  <script>
+    // ---- Opening (letter-unfold) animation ----
+    const cover = document.getElementById('cover');
+    const main = document.getElementById('main');
+    document.documentElement.classList.add('locked');
+
+    function openInvite() {
+      cover.classList.add('open');
+      main.classList.add('show');
+      document.documentElement.classList.remove('locked');
+      setTimeout(() => { cover.classList.add('hidden'); }, 1250);
+    }
+    document.getElementById('tapToOpen').addEventListener('click', openInvite);
+    cover.addEventListener('click', openInvite);
+
+    // ---- Countdown timer ----
+    const target = new Date('2027-01-10T07:30:00+05:30').getTime();
+    function tick() {
+      const now = Date.now();
+      let diff = Math.max(0, target - now);
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      const pad = n => String(n).padStart(2, '0');
+      document.getElementById('cd-days').textContent = pad(d);
+      document.getElementById('cd-hours').textContent = pad(h);
+      document.getElementById('cd-mins').textContent = pad(m);
+      document.getElementById('cd-secs').textContent = pad(s);
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // ---- Background music autoplay ----
+    const audio = document.getElementById('bg-music');
+    const muteBtn = document.getElementById('mute-btn');
+    const iconSound = document.getElementById('icon-sound');
+    const iconMuted = document.getElementById('icon-muted');
+
+    // Attempt autoplay on first user interaction (browser policy)
+    let started = false;
+    function startMusic() {
+      if (!started) {
+        audio.volume = 0.45;
+        audio.play().catch(() => { }); // silently fail if still blocked
+        started = true;
+      }
+    }
+    document.addEventListener('click', startMusic, { once: true });
+    document.addEventListener('scroll', startMusic, { once: true });
+    document.addEventListener('touchstart', startMusic, { once: true });
+
+    // Also try immediate autoplay (works on some browsers / after reload)
+    window.addEventListener('load', () => {
+      audio.volume = 0.45;
+      audio.play().then(() => { started = true; }).catch(() => { });
+    });
+
+    // Mute / unmute toggle
+    muteBtn.addEventListener('click', (e) => {
+      e.stopPropagation(); // prevent the startMusic 'once' listener from firing twice
+      startMusic();
+      if (audio.paused) {
+        audio.play();
+        iconSound.style.display = '';
+        iconMuted.style.display = 'none';
+      } else {
+        audio.pause();
+        iconSound.style.display = 'none';
+        iconMuted.style.display = '';
+      }
+    });
+  </script>
+
+</body>
+
+</html>
