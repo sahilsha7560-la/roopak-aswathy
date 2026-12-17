@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Roopak and Aswathy//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ceremony-20270110@roopak-aswathy
+DTSTAMP:20261217T000000Z
+SUMMARY:Wedding Ceremony — Roopak & Aswathy
+DTSTART;TZID=Asia/Kolkata:20270110T073000
+DTEND;TZID=Asia/Kolkata:20270110T083000
+LOCATION:Guruvayur Sree Krishna Temple\, Guruvayur\, Thrissur\, Kerala
+DESCRIPTION:Wedding ceremony of Roopak & Aswathy (7:30 AM – 8:30 AM). Directions: https://www.google.com/maps/search/?api=1&query=Guruvayur+Sree+Krishna+Temple+Guruvayur+Thrissur+Kerala
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
