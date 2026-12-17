@@ -371,21 +371,21 @@
     @media (max-width: 899px) {
       .hero {
         padding-top: 36px;
-        min-height: 0;
-        padding-bottom: calc(117vw + 16px);
-        background:
-          linear-gradient(to bottom, #FFF5F6, rgba(255, 245, 246, 0)) center calc(100% - 117vw) / 100% 7vw no-repeat,
-          linear-gradient(#FFF5F6, #FFF5F6) top / 100% calc(100% - 117vw) no-repeat,
-          url('hero-bg-desktop.jpg') center bottom / 100% auto no-repeat,
-          #FFF5F6;
+        justify-content: flex-start;
+        min-height: max(100svh, 216.4vw);
+        padding-bottom: 60px;
+        background: #FFF5F6 url('hero-bg.jpg') center bottom / cover no-repeat;
       }
+      @media (max-width: 380px) { .hero { min-height: max(100svh, 236vw); } }
+      @media (max-width: 340px) { .hero { min-height: max(100svh, 262vw); } }
       .hero-rings { margin-bottom: 12px !important; }
       .hero-rings img { width: 76px !important; }
       .hero-names { margin: 12px 0 4px; }
       .hero .scroll-cue {
         position: absolute;
         left: 50%;
-        bottom: 22px;
+        top: calc(100svh - 66px);
+        bottom: auto;
         transform: translateX(-50%);
         margin: 0;
         width: 44px;
